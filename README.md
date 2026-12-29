@@ -1,6 +1,6 @@
 # Hi, I'm Sujan Giri
 
-I build data analytics projects and small systems tools. I work with Python, SQL, C and Power BI.
+I am a BSc CSIT student at Himalaya College of Engineering (Tribhuvan University). I build data analytics projects and small systems tools with Python, SQL, C and Power BI.
 
 ## Highlights
 
@@ -8,6 +8,13 @@ I build data analytics projects and small systems tools. I work with Python, SQL
 - Found in a telecom churn study that month-to-month customers churn at 42.7%, against 2.8% on two-year contracts. The difference is statistically significant (p < 0.001).
 - Built a star-schema SQL warehouse with SCD Type 2 history, window functions and an index.
 - Completed 7 data analysis projects with Python, SQL and Pandas.
+
+## Education
+
+**Bachelor of Science in Computer Science and Information Technology (BSc CSIT)**  
+Himalaya College of Engineering, Tribhuvan University
+
+Relevant coursework: Mathematics, Statistics, Data Structures and Algorithms, C and C++ programming, data analysis.
 
 ## Projects
 
@@ -34,9 +41,10 @@ I build data analytics projects and small systems tools. I work with Python, SQL
 
 ## Skills
 
-- **Languages:** Python, SQL (PostgreSQL, SQLite), C, DAX
+- **Languages:** Python, SQL (PostgreSQL, SQLite), C, C++, DAX
 - **Data:** Pandas, NumPy, SciPy, Matplotlib
 - **Reporting:** Power BI
+- **Foundations:** Data structures and algorithms, mathematics, statistics
 
 ## Links
 
